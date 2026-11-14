@@ -5,6 +5,22 @@
   "end": "2018-09-28T00:00:00.000-04:00",
   "description": "Notional sample event for UI layout.",
   "jobId": "2017-04-lumen-freight-staff-engineer",
-  "lastMod": "2026-11-14T16:42:14.836-05:00",
-  "copy": []
+  "lastMod": "2026-11-14T17:25:20.357-05:00",
+  "copy": [
+    {
+      "id": "514df5d8-b6f0-4bea-b199-e07dd9263d5d",
+      "text": "Notional sample bullet 1 for UI layout. Not a real claim.",
+      "createdAt": "2026-11-14T17:25:20.313-05:00"
+    },
+    {
+      "id": "85052783-0f57-45f2-813b-71b39bd391aa",
+      "text": "Notional sample bullet 2 for UI layout. Not a real claim.",
+      "createdAt": "2026-11-14T17:25:20.336-05:00"
+    },
+    {
+      "id": "407cbad9-7e2c-48cd-9a5c-972838223197",
+      "text": "Notional sample bullet 3 for UI layout. Not a real claim.",
+      "createdAt": "2026-11-14T17:25:20.357-05:00"
+    }
+  ]
 }

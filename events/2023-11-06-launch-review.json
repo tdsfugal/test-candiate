@@ -5,6 +5,67 @@
   "end": "2023-11-06T00:00:00.000-05:00",
   "description": "Notional sample event for UI layout.",
   "jobId": "2021-09-nimbus-labs-engineering-manager",
-  "lastMod": "2026-11-14T16:42:14.851-05:00",
-  "copy": []
+  "lastMod": "2026-11-14T17:25:20.291-05:00",
+  "copy": [
+    {
+      "id": "0a1a89df-5a2f-4615-a3ab-5c54ea48ff65",
+      "text": "Notional sample bullet 1 for UI layout. Not a real claim.",
+      "createdAt": "2026-11-14T17:25:20.037-05:00"
+    },
+    {
+      "id": "899c2c6c-e89c-4422-bffe-2df277edca5e",
+      "text": "Notional sample bullet 2 for UI layout. Not a real claim.",
+      "createdAt": "2026-11-14T17:25:20.065-05:00"
+    },
+    {
+      "id": "b772de24-5681-4e3f-ac58-b0fd46f54564",
+      "text": "Notional sample bullet 3 for UI layout. Not a real claim.",
+      "createdAt": "2026-11-14T17:25:20.090-05:00"
+    },
+    {
+      "id": "b2a8748d-573a-46dd-8ae6-a1eef8d3b0e4",
+      "text": "Notional sample bullet 4 for UI layout. Not a real claim.",
+      "createdAt": "2026-11-14T17:25:20.113-05:00"
+    },
+    {
+      "id": "48e04bcb-f1af-4434-8083-50b1c5451e1a",
+      "text": "Notional sample bullet 5 for UI layout. Not a real claim.",
+      "createdAt": "2026-11-14T17:25:20.135-05:00"
+    },
+    {
+      "id": "590bd837-3607-4905-b535-3f643b284bbe",
+      "text": "Notional sample bullet 6 for UI layout. Not a real claim.",
+      "createdAt": "2026-11-14T17:25:20.157-05:00"
+    },
+    {
+      "id": "6de654b5-0686-4f97-aaa1-a3aad509bf1b",
+      "text": "Notional sample bullet 7 for UI layout. Not a real claim.",
+      "createdAt": "2026-11-14T17:25:20.179-05:00"
+    },
+    {
+      "id": "bc8e800d-bdb0-4073-94c5-0e97ee853084",
+      "text": "Notional sample bullet 8 for UI layout. Not a real claim.",
+      "createdAt": "2026-11-14T17:25:20.203-05:00"
+    },
+    {
+      "id": "144cef78-e3f0-40b3-96a7-ea2cdc614db1",
+      "text": "Notional sample bullet 9 for UI layout. Not a real claim.",
+      "createdAt": "2026-11-14T17:25:20.225-05:00"
+    },
+    {
+      "id": "3cc4eb30-0c6d-49ef-9fe9-4621f029320f",
+      "text": "Notional sample bullet 10 for UI layout. Not a real claim.",
+      "createdAt": "2026-11-14T17:25:20.248-05:00"
+    },
+    {
+      "id": "b9e968cc-61e1-4fbe-a09f-07bbf48087a6",
+      "text": "Notional sample bullet 11 for UI layout. Not a real claim.",
+      "createdAt": "2026-11-14T17:25:20.269-05:00"
+    },
+    {
+      "id": "f8140ea4-c4a9-44cb-8a9c-079f79080e17",
+      "text": "Notional sample bullet 12 for UI layout. Not a real claim.",
+      "createdAt": "2026-11-14T17:25:20.291-05:00"
+    }
+  ]
 }
