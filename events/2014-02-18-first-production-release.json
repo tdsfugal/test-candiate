@@ -3,7 +3,12 @@
   "name": "First production release",
   "start": "2014-02-18T00:00:00.000-05:00",
   "end": "2014-02-18T00:00:00.000-05:00",
-  "description": "Notional sample event for UI layout.",
+  "description": {
+    "situation": "Notional sample event for UI layout.",
+    "task": "",
+    "action": "",
+    "result": ""
+  },
   "jobId": "2013-09-harbor-point-software-full-stack-enginee",
   "lastMod": "2026-11-14T16:42:14.829-05:00",
   "copy": []

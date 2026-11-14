@@ -3,7 +3,12 @@
   "name": "Wind tunnel test series",
   "start": "1991-03-11T00:00:00.000-05:00",
   "end": "1991-04-19T00:00:00.000-04:00",
-  "description": "Notional sample event for UI layout.",
+  "description": {
+    "situation": "Notional sample event for UI layout.",
+    "task": "",
+    "action": "",
+    "result": ""
+  },
   "jobId": "1990-06-bluestem-aerospace-aerodynamics-engineer",
   "lastMod": "2026-11-14T16:42:14.787-05:00",
   "copy": []

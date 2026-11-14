@@ -3,7 +3,12 @@
   "name": "Program award",
   "start": "2001-07-16T00:00:00.000-04:00",
   "end": "2001-07-16T00:00:00.000-04:00",
-  "description": "Notional sample event for UI layout.",
+  "description": {
+    "situation": "Notional sample event for UI layout.",
+    "task": "",
+    "action": "",
+    "result": ""
+  },
   "jobId": "1995-09-cobalt-ridge-systems-systems-engineer",
   "lastMod": "2026-11-14T16:42:14.805-05:00",
   "copy": []

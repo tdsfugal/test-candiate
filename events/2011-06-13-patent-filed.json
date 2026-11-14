@@ -3,7 +3,12 @@
   "name": "Patent filed",
   "start": "2011-06-13T00:00:00.000-04:00",
   "end": "2011-06-13T00:00:00.000-04:00",
-  "description": "Notional sample event for UI layout.",
+  "description": {
+    "situation": "Notional sample event for UI layout.",
+    "task": "",
+    "action": "",
+    "result": ""
+  },
   "jobId": "2008-03-cobalt-ridge-systems-chief-engineer",
   "lastMod": "2026-11-14T16:42:14.822-05:00",
   "copy": []

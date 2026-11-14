@@ -3,7 +3,12 @@
   "name": "Design review lead",
   "start": "1994-05-02T00:00:00.000-04:00",
   "end": "1994-05-06T00:00:00.000-04:00",
-  "description": "Notional sample event for UI layout.",
+  "description": {
+    "situation": "Notional sample event for UI layout.",
+    "task": "",
+    "action": "",
+    "result": ""
+  },
   "jobId": "1990-06-bluestem-aerospace-aerodynamics-engineer",
   "lastMod": "2026-11-14T16:42:14.794-05:00",
   "copy": []

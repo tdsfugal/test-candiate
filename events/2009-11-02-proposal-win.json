@@ -1,10 +1,31 @@
 {
   "id": "2009-11-02-proposal-win",
-  "name": "Proposal win",
+  "name": "Proposal Win",
   "start": "2009-11-02T00:00:00.000-05:00",
   "end": "2009-11-02T00:00:00.000-05:00",
-  "description": "Notional sample event for UI layout.",
+  "description": {
+    "situation": "Proposal for left handed smoke shifter",
+    "task": "Make a compelling smoke shifting section",
+    "action": "Wrote some amazing copy, made a table, and did the layout in MS office.",
+    "result": "We won the contract valued at $10M"
+  },
   "jobId": "2008-03-cobalt-ridge-systems-chief-engineer",
-  "lastMod": "2026-11-14T16:42:14.820-05:00",
-  "copy": []
+  "lastMod": "2026-11-14T17:44:27.585-05:00",
+  "copy": [
+    {
+      "id": "8500c229-9220-46d1-ba8f-053b64a6178d",
+      "text": "Wrote the left-handed smoke shifter for a $10M proposal that won",
+      "createdAt": "2026-11-14T17:42:35.127-05:00"
+    },
+    {
+      "id": "0f7b9f67-56ed-4047-8f9b-ff7b157d0467",
+      "text": "Single handedly won a $10M contract by being really bold with the left-handed smoke shifter section",
+      "createdAt": "2026-11-14T17:43:14.121-05:00"
+    },
+    {
+      "id": "9c26c660-ae60-4c2d-9796-ee9b988b17dc",
+      "text": "Single handedly won a $10M contract by being really bold with the left-handed smoke shifter section. Fred was amazed.",
+      "createdAt": "2026-11-14T17:44:27.585-05:00"
+    }
+  ]
 }

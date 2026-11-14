@@ -3,7 +3,12 @@
   "name": "Reorg",
   "start": "2025-01-13T00:00:00.000-05:00",
   "end": "2025-01-31T00:00:00.000-05:00",
-  "description": "Notional sample event for UI layout.",
+  "description": {
+    "situation": "Notional sample event for UI layout.",
+    "task": "",
+    "action": "",
+    "result": ""
+  },
   "jobId": "2021-09-nimbus-labs-engineering-manager",
   "lastMod": "2026-11-14T16:42:14.854-05:00",
   "copy": []

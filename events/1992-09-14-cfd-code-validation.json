@@ -3,7 +3,12 @@
   "name": "CFD code validation",
   "start": "1992-09-14T00:00:00.000-04:00",
   "end": "1993-02-26T00:00:00.000-05:00",
-  "description": "Notional sample event for UI layout.",
+  "description": {
+    "situation": "Notional sample event for UI layout.",
+    "task": "",
+    "action": "",
+    "result": ""
+  },
   "jobId": "1990-06-bluestem-aerospace-aerodynamics-engineer",
   "lastMod": "2026-11-14T16:42:14.791-05:00",
   "copy": []
