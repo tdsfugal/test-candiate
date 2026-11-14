@@ -2,14 +2,40 @@
   "id": "2014-02-18-first-production-release",
   "name": "First production release",
   "start": "2014-02-18T00:00:00.000-05:00",
-  "end": "2014-02-18T00:00:00.000-05:00",
+  "end": "2014-02-19T00:00:00.000-05:00",
   "description": {
-    "situation": "Notional sample event for UI layout.",
-    "task": "",
-    "action": "",
-    "result": ""
+    "situation": "Foo was missing",
+    "task": "Create a foo",
+    "action": "Created a foo",
+    "result": "Now had a foo"
   },
   "jobId": "2013-09-harbor-point-software-full-stack-enginee",
-  "lastMod": "2026-11-14T16:42:14.829-05:00",
-  "copy": []
+  "lastMod": "2026-11-14T18:07:18.902-05:00",
+  "copy": [
+    {
+      "id": "5bd68eb2-e060-4b34-b492-f2a16d03f58e",
+      "text": "foo",
+      "createdAt": "2026-11-14T18:06:09.532-05:00"
+    },
+    {
+      "id": "e6c1098a-938b-4374-871f-81042770e291",
+      "text": "bar",
+      "createdAt": "2026-11-14T18:06:13.575-05:00"
+    },
+    {
+      "id": "40fad3f1-f613-432b-81d4-0ae46c93452c",
+      "text": "bing",
+      "createdAt": "2026-11-14T18:06:18.493-05:00"
+    },
+    {
+      "id": "4a673c23-0e6e-4828-8752-13b52a6b7f8b",
+      "text": "bang",
+      "createdAt": "2026-11-14T18:06:23.712-05:00"
+    },
+    {
+      "id": "13688066-7988-44d6-aeb5-1ca20db357f2",
+      "text": "bongo",
+      "createdAt": "2026-11-14T18:07:18.902-05:00"
+    }
+  ]
 }
